@@ -1,4 +1,4 @@
-LITTLE ELSEWHERE — SOFTWARE DISTRIBUTION LICENSE
+LITTLE ELSEWHERE — SOURCE CODE LICENSE
 Copyright (c) 2026 Little Elsewhere (sOph). All rights reserved.
 
 SoundScript — software by Little Elsewhere.
@@ -6,59 +6,68 @@ SoundScript — software by Little Elsewhere.
 1. SCOPE
 
 This License governs the use, reproduction, modification and
-distribution of the official SoundScript application binaries
-(the "Software") distributed through the Releases of this
-repository, including the APK packages and any other builds
-published here.
+distribution of the original source code of the SoundScript project
+(the "Original Software").
 
-The Software contains third-party components listed in Section 3,
-which remain governed exclusively by their respective licenses.
+The Original Software is the entire contents of this repository,
+excluding the third-party components listed in Section 3, which
+remain governed exclusively by their respective licenses.
 
 2. ALL RIGHTS RESERVED
 
-Except as permitted by applicable law and as provided in Section
-3, without prior written authorization from Little Elsewhere you
-may not:
+Except as permitted by applicable law and as provided in Section 3,
+without prior written authorization from Little Elsewhere you may
+not:
 
-  a) copy, reproduce or redistribute the Software, in whole or in
-     part;
-  b) modify, adapt, translate or create derivative works of it;
+  a) copy, reproduce or redistribute the Original Software, in
+     whole or in part;
+  b) modify, adapt or create derivative works of it;
   c) use it for commercial purposes or integrate it into other
-     products or services;
-  d) present it, in whole or in part, as your own work;
-  e) decompile, disassemble or reverse engineer the Software,
-     except to the extent that such activity is expressly
-     permitted by applicable law.
+     products, services or repositories;
+  d) present it, in whole or in part, as your own work.
+
+Viewing and forking this repository on GitHub remain possible
+under the GitHub Terms of Service; forking confers no right to
+use, modify or redistribute the Original Software outside the
+platform.
 
 The official SoundScript application and website are free for
-anyone to use in accordance with the product’s Terms of Service.
-This License does not restrict the use of the published product.
+anyone to use in accordance with the product's Terms of Service.
+This License concerns the source code only and does not restrict
+the use of the published product in any way.
 
 3. THIRD-PARTY COMPONENTS (EXCLUSIONS)
 
-This License does not apply to the following components, included
-in the distributed application under their respective licenses,
-with the rights of their respective copyright holders. Anyone
-receiving them retains all rights granted by those licenses,
-including the right to reproduce, modify and redistribute them as
-those licenses provide. No component in this section is covered by
-the prohibitions of Section 2.
+This License does not apply to the following components,
+distributed with the project under their respective licenses.
+No component in this section is covered by the prohibitions of
+Section 2.
 
-  - Roboto Flex (roboto-flex.woff2) — SIL Open Font License 1.1
-  - Capacitor — MIT
-  - transformers.js — Apache-2.0
-  - Whisper speech models — MIT
+  - public/fonts/roboto-flex.woff2 — Roboto Flex — SIL Open Font
+    License 1.1 (text: public/fonts/LICENSE-roboto-flex.txt)
+  - Runtime dependencies, not committed in this repository but
+    included in distributed builds: Capacitor (MIT); transformers.js
+    (Apache-2.0); Whisper speech models (MIT).
 
 4. DISTRIBUTION
 
-Anyone distributing the Software, or parts of it, must:
+Anyone distributing the Original Software, or an application
+containing it, must:
 
   - keep intact the copyright notices and license files of any
-    third-party components included in the distributed application;
+    third-party components included in this repository or in
+    distributed builds;
   - not remove or obscure the attributions contained in those
     components.
 
-5. NO WARRANTY
+5. PREVIOUS VERSIONS
+
+Commits and releases published before the adoption of this
+License, when this repository was distributed under the MIT
+License, remain distributed under the MIT License. This License
+applies to subsequent commits and releases.
+
+6. NO WARRANTY
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
 EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
@@ -69,13 +78,13 @@ CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-6. CONTACT
+7. CONTACT
 
 For requests for permission to use, reproduce or integrate the
 software, or for commercial licenses:
-ciao@littleelsewhere.com
+ciao@littlelsewhere.com
 
-7. LANGUAGE
+8. LANGUAGE
 
 This License is provided in English and Italian. In case of any
 conflict or inconsistency between the two versions, the English
@@ -86,22 +95,21 @@ version prevails.
 VERSIONE ITALIANA (riferimento; in caso di conflitto prevale il
 testo inglese)
 
-LITTLE ELSEWHERE — LICENZA DI DISTRIBUZIONE DEL SOFTWARE
-Copyright (c) 2026 Little Elsewhere (sOph). Tutti i diritti riservati.
+LITTLE ELSEWHERE — LICENZA DI CODICE SORGENTE
+Copyright (c) 2026 Little Elsewhere (sOph). Tutti i diritti
+riservati.
 
 SoundScript — software di Little Elsewhere.
 
 1. OGGETTO
 
-La presente licenza ("Licenza") regola l’uso, la riproduzione, la
-modifica e la distribuzione dei binari ufficiali dell’applicazione
-SoundScript ("Software") distribuiti tramite le Release di questa
-repository, inclusi i pacchetti APK e ogni altra build pubblicata
-qui.
+La presente licenza ("Licenza") regola l'uso, la riproduzione, la
+modifica e la distribuzione del codice sorgente originale del
+progetto SoundScript ("Software Originale").
 
-Il Software contiene componenti di terze parti elencati nella
-Sezione 3, che restano governati esclusivamente dalle rispettive
-licenze.
+Il Software Originale è l'intero contenuto di questa repository,
+esclusi i componenti di terze parti elencati nella Sezione 3, che
+restano governati esclusivamente dalle rispettive licenze.
 
 2. TUTTI I DIRITTI RISERVATI
 
@@ -109,64 +117,72 @@ Salvo quanto consentito dalla legge applicabile e quanto previsto
 dalla Sezione 3, senza previa autorizzazione scritta di Little
 Elsewhere non è consentito:
 
-  a) copiare, riprodurre o ridistribuire il Software, in tutto o
-     in parte;
-  b) modificarlo, adattarlo, tradurlo o creare opere derivate;
-  c) usarlo per scopi commerciali o integrarlo in altri prodotti
-     o servizi;
-  d) presentarlo, in tutto o in parte, come opera propria;
-  e) decompilare, disassemblare o fare reverse engineering del
-     Software, salvo nei limiti in cui tale attività è espressamente
-     consentita dalla legge applicabile.
+  a) copiare, riprodurre o ridistribuire il Software Originale,
+     in tutto o in parte;
+  b) modificarlo, adattarlo o creare opere derivate;
+  c) usarlo per scopi commerciali o integrarlo in altri prodotti,
+     servizi o repository;
+  d) presentarlo, in tutto o in parte, come opera propria.
 
-L’applicazione ufficiale SoundScript e il relativo sito sono
-gratuiti per chiunque secondo i Termini di Servizio del prodotto.
-La presente Licenza non restringe in alcun modo l’uso del
-prodotto pubblicato.
+La visualizzazione e il fork della repository su GitHub restano
+possibili ai sensi dei Termini di Servizio di GitHub; il fork non
+conferisce alcun diritto di uso, modifica o redistribuzione del
+Software Originale al di fuori della piattaforma.
+
+L'applicazione e il sito web ufficiali di SoundScript sono
+gratuiti e liberamente utilizzabili da chiunque secondo i Termini
+di servizio del prodotto. La presente Licenza riguarda
+esclusivamente il codice sorgente e non limita in alcun modo
+l'uso del prodotto pubblicato.
 
 3. COMPONENTI DI TERZE PARTI (ESCLUSIONI)
 
-La presente Licenza non si applica ai seguenti componenti, inclusi
-nell’applicazione distribuita alle rispettive condizioni di
-licenza, con i diritti dei rispettivi titolari. Chi li riceve
-conserva tutti i diritti concessi da tali licenze, incluso il
-diritto di riprodurli, modificarli e ridistribuirli come quelle
-licenze prevedono. Nessun componente di questa sezione è coperto dai
-divieti della Sezione 2.
+La presente Licenza non si applica ai seguenti componenti,
+distribuiti insieme al progetto sotto le rispettive licenze.
+Nessun componente di questa sezione è coperto dai divieti della
+Sezione 2.
 
-  - Roboto Flex (roboto-flex.woff2) — SIL Open Font License 1.1
-  - Capacitor — MIT
-  - transformers.js — Apache-2.0
-  - Whisper speech models — MIT
+  - public/fonts/roboto-flex.woff2 — Roboto Flex — SIL Open Font
+    License 1.1 (testo: public/fonts/LICENSE-roboto-flex.txt)
+  - Dipendenze runtime, non committate in questa repository ma
+    incluse nelle build distribuite: Capacitor (MIT);
+    transformers.js (Apache-2.0); modelli Whisper (MIT).
 
 4. DISTRIBUZIONE
 
-Chi distribuisce il Software, o parti di esso, deve:
+Chi distribuisce il Software Originale, o un'applicazione che lo
+contiene, deve:
 
-  - mantenere intatti i notice di copyright e i file di licenza di
-    ogni componente di terze parti incluso nell’applicazione
-    distribuita;
-  - non rimuovere o oscurare le attribuzioni contenute in quei
+  - mantenere intatte le diciture di copyright e i file di
+    licenza dei componenti di terze parti inclusi in questa
+    repository o nelle build distribuite;
+  - non rimuovere o offuscare le attribuzioni contenute in tali
     componenti.
 
-5. NESSUNA GARANZIA
+5. VERSIONI PRECEDENTI
 
-IL SOFTWARE È FORNITO "COSÌ COME È", SENZA GARANZIE DI ALCUN TIPO,
-ESPLICITE O IMPLICITE, INCLUSE MA NON LIMITATE ALLE GARANZIE DI
-COMMERCIABILITÀ, IDONEITÀ A UN PARTICOLARE SCOPO E NON
-VIOLAZIONE. IN NESSUN CASO L’AUTORE POTRÀ ESSERE RITENUTO
-RESPONSABILE PER RECLAMI, DANNI O ALTRE RESPONSABILITÀ, SIA IN
-AZIONE DI CONTRATTO, TORTO O ALTRO, DERIVANTI DA, CONSEQUENZIALI A
-O CONNESSE AL SOFTWARE O AL SUO USO.
+I commit e le release pubblicati prima dell'adozione della
+presente Licenza, quando questa repository era distribuita sotto
+licenza MIT, restano distribuiti sotto licenza MIT. La presente
+Licenza si applica ai commit e alle release successive.
 
-6. CONTATTI
+6. NESSUNA GARANZIA
 
-Per richieste di autorizzazione all’uso, alla riproduzione o
-all’integrazione del software, o per licenze commerciali:
-ciao@littleelsewhere.com
+IL SOFTWARE È FORNITO "COSÌ COM'È", SENZA GARANZIE DI ALCUN TIPO,
+ESPLICITE O IMPLICITE, INCLUSE, A TITOLO ESEMPLIFICATIVO, LE
+GARANZIE DI COMMERCIABILITÀ, IDONEITÀ A UN PARTICOLARE SCOPO E
+NON VIOLAZIONE. IN NESSUN CASO L'AUTORE SARÀ RESPONSABILE PER
+RECLAMI, DANNI O ALTRE RESPONSABILITÀ, DERIVANTI DA, O CONNESSI
+ALL'USO DEL SOFTWARE.
 
-7. LINGUA
+7. CONTATTI
 
-La presente Licenza è fornita in inglese e in italiano. In caso di
-conflitto o incongruenza tra le due versioni, prevale il testo
-inglese.
+Per richieste di autorizzazione all'uso, alla riproduzione,
+all'integrazione o a licenze commerciali:
+ciao@littlelsewhere.com
+
+8. LINGUA
+
+La presente Licenza è fornita in lingua inglese e italiana. In
+caso di conflitto o incongruenza tra le due versioni, prevale la
+versione in lingua inglese.
