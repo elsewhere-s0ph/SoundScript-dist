@@ -60,14 +60,7 @@ containing it, must:
   - not remove or obscure the attributions contained in those
     components.
 
-5. PREVIOUS VERSIONS
-
-Commits and releases published before the adoption of this
-License, when this repository was distributed under the MIT
-License, remain distributed under the MIT License. This License
-applies to subsequent commits and releases.
-
-6. NO WARRANTY
+5. NO WARRANTY
 
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
 EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES
@@ -78,13 +71,13 @@ CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN
 CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-7. CONTACT
+6. CONTACT
 
 For requests for permission to use, reproduce or integrate the
 software, or for commercial licenses:
 ciao@littlelsewhere.com
 
-8. LANGUAGE
+7. LANGUAGE
 
 This License is provided in English and Italian. In case of any
 conflict or inconsistency between the two versions, the English
@@ -159,14 +152,7 @@ contiene, deve:
   - non rimuovere o offuscare le attribuzioni contenute in tali
     componenti.
 
-5. VERSIONI PRECEDENTI
-
-I commit e le release pubblicati prima dell'adozione della
-presente Licenza, quando questa repository era distribuita sotto
-licenza MIT, restano distribuiti sotto licenza MIT. La presente
-Licenza si applica ai commit e alle release successive.
-
-6. NESSUNA GARANZIA
+5. NESSUNA GARANZIA
 
 IL SOFTWARE È FORNITO "COSÌ COM'È", SENZA GARANZIE DI ALCUN TIPO,
 ESPLICITE O IMPLICITE, INCLUSE, A TITOLO ESEMPLIFICATIVO, LE
@@ -175,13 +161,13 @@ NON VIOLAZIONE. IN NESSUN CASO L'AUTORE SARÀ RESPONSABILE PER
 RECLAMI, DANNI O ALTRE RESPONSABILITÀ, DERIVANTI DA, O CONNESSI
 ALL'USO DEL SOFTWARE.
 
-7. CONTATTI
+6. CONTATTI
 
 Per richieste di autorizzazione all'uso, alla riproduzione,
 all'integrazione o a licenze commerciali:
 ciao@littlelsewhere.com
 
-8. LINGUA
+7. LINGUA
 
 La presente Licenza è fornita in lingua inglese e italiana. In
 caso di conflitto o incongruenza tra le due versioni, prevale la
