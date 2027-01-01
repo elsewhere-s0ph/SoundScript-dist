@@ -13,7 +13,7 @@
 
 [Live app](https://soundscript-app.pages.dev/) · [Landing page](https://soundscript.littlelsewhere.com/) · [Releases](../../releases) · [Download APK](https://github.com/elsewhere-s0ph/SoundScript-dist/releases/latest/download/SoundScript.apk) · [Issues](../../issues)
 
-![PWA](https://img.shields.io/badge/PWA-installable-4f46e5) ![Android](https://img.shields.io/badge/Android-Capacitor%20APK-3ddc84) ![Serverless](https://img.shields.io/badge/backend-none%20·%20serverless-success) ![Hosted on](https://img.shields.io/badge/hosted%20on-Cloudflare%20Pages-f38020) [![Release](https://img.shields.io/github/v/release/elsewhere-s0ph/SoundScript?label=APK&color=34d399)](../../releases/latest)
+![PWA](https://img.shields.io/badge/PWA-installable-4f46e5) ![Android](https://img.shields.io/badge/Android-Capacitor%20APK-3ddc84) ![Serverless](https://img.shields.io/badge/backend-none%20·%20serverless-success) ![Hosted on](https://img.shields.io/badge/hosted%20on-Cloudflare%20Pages-f38020) [![Release](https://img.shields.io/github/v/release/elsewhere-s0ph/SoundScript-dist?label=APK&color=34d399)](../../releases/latest)
 
 </div>
 
