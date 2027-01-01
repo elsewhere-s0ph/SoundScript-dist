@@ -11,7 +11,7 @@
 
 [**🇬🇧 English**](#english) · [**🇮🇹 Italiano**](#italiano)
 
-[Live app](https://soundscript-app.pages.dev/) · [Landing page](https://soundscript.littlelsewhere.com/) · [Releases](../../releases) · [Download APK](https://github.com/elsewhere-s0ph/SoundScript-dist/releases/latest/download/SoundScript.apk) · [Issues](../../issues)
+[Live app](https://soundscript-app.pages.dev/) · [Landing page](https://soundscript.littlelsewhere.com/) · [Releases](../../releases) · [Download APK](../../releases/latest/download/SoundScript.apk) · [Issues](../../issues)
 
 ![PWA](https://img.shields.io/badge/PWA-installable-4f46e5) ![Android](https://img.shields.io/badge/Android-Capacitor%20APK-3ddc84) ![Serverless](https://img.shields.io/badge/backend-none%20·%20serverless-success) ![Hosted on](https://img.shields.io/badge/hosted%20on-Cloudflare%20Pages-f38020) [![Release](https://img.shields.io/github/v/release/elsewhere-s0ph/SoundScript-dist?label=APK&color=34d399)](../../releases/latest)
 
@@ -23,7 +23,7 @@
 ## 🇬🇧 English
 
 > [!TIP]
-> **Try it now:** [soundscript-app.pages.dev](https://soundscript-app.pages.dev/) — no signup, no server, no data leaving your device except the API calls you configure yourself. Or install the [Android APK](https://github.com/elsewhere-s0ph/SoundScript-dist/releases/latest/download/SoundScript.apk).
+> **Try it now:** [soundscript-app.pages.dev](https://soundscript-app.pages.dev/) — no signup, no server, no data leaving your device except the API calls you configure yourself. Or install the [Android APK](../../releases/latest/download/SoundScript.apk).
 
 ### What is SoundScript?
 
@@ -104,7 +104,7 @@ The channels do not interfere: native-only modules activate inside the APK, web-
 
 ### Install as an app
 
-- **Android (APK, recommended for sharing):** download [`SoundScript.apk`](https://github.com/elsewhere-s0ph/SoundScript-dist/releases/latest/download/SoundScript.apk), open it, allow install from that source. Share a voice note from WhatsApp → transcription starts. Updates happen in-app: Info → *Check for updates*, or wait for the background notification; same package + signature, installs over the old one and keeps your data.
+- **Android (APK, recommended for sharing):** download [`SoundScript.apk`](../../releases/latest/download/SoundScript.apk), open it, allow install from that source. Share a voice note from WhatsApp → transcription starts. Updates happen in-app: Info → *Check for updates*, or wait for the background notification; same package + signature, installs over the old one and keeps your data.
 - **Android / Desktop Chrome-Edge (PWA):** install prompt with screenshots; long-press the icon for shortcuts. Updates arrive automatically.
 - **iOS / iPadOS:** Safari → Share → *Add to Home Screen*.
 
@@ -154,7 +154,7 @@ Personal project — all rights reserved unless a LICENSE file states otherwise.
 ## 🇮🇹 Italiano
 
 > [!TIP]
-> **Provalo subito:** [soundscript-app.pages.dev](https://soundscript-app.pages.dev/) — nessuna registrazione, nessun server, nessun dato che lascia il dispositivo tranne le chiamate API che configuri tu. Oppure installa l'[APK Android](https://github.com/elsewhere-s0ph/SoundScript-dist/releases/latest/download/SoundScript.apk).
+> **Provalo subito:** [soundscript-app.pages.dev](https://soundscript-app.pages.dev/) — nessuna registrazione, nessun server, nessun dato che lascia il dispositivo tranne le chiamate API che configuri tu. Oppure installa l'[APK Android](../../releases/latest/download/SoundScript.apk).
 
 ### Cos'è SoundScript?
 
@@ -235,7 +235,7 @@ I canali non interferiscono: i moduli solo-nativi si attivano dentro l'APK, quel
 
 ### Installa come app
 
-- **Android (APK, consigliato per la condivisione):** scarica [`SoundScript.apk`](https://github.com/elsewhere-s0ph/SoundScript-dist/releases/latest/download/SoundScript.apk), aprilo, consenti l'installazione da quella origine. Condividi un vocale da WhatsApp → la trascrizione parte. Gli aggiornamenti avvengono in-app: Info → *Controlla aggiornamenti*, oppure attendi la notifica background; stesso package + firma, si installa sopra il vecchio e mantiene i dati.
+- **Android (APK, consigliato per la condivisione):** scarica [`SoundScript.apk`](../../releases/latest/download/SoundScript.apk), aprilo, consenti l'installazione da quella origine. Condividi un vocale da WhatsApp → la trascrizione parte. Gli aggiornamenti avvengono in-app: Info → *Controlla aggiornamenti*, oppure attendi la notifica background; stesso package + firma, si installa sopra il vecchio e mantiene i dati.
 - **Android / Desktop Chrome-Edge (PWA):** prompt di installazione con screenshot; tieni premuta l'icona per le scorciatoie. Gli aggiornamenti arrivano automaticamente.
 - **iOS / iPadOS:** Safari → Condividi → *Aggiungi a Home*.
 
